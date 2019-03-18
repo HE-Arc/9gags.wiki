@@ -9,12 +9,17 @@
 - Base de données: MySQL
 
 ## Fonctionnalités:
+### Espace invité
 - Créer un compte
 - Se connecter
 - Mot de passe oublié
-- Uploader une nouvelle image par un utilisateur
 - Consulter les flux des images
-  - new
+  - New
   - Top
-  - random
-- Pourvoir activer le oneView (voir une seule fois une image dans le flux à l'exception du top)
+  - Random
+
+### Espace membre
+- Uploader une nouvelle image par un utilisateur
+- Pourvoir activer le OneView (voir une seule fois une image dans le flux à l'exception du top)
+- Commenter une image
+- Up ou down une image
