@@ -6,7 +6,7 @@
 ## Technologies:
 - Backend: Asp.net Core(C#)
 - Frontend: Vuejs (Javascript)
-- Base de données: Mysql
+- Base de données: MySQL
 
 ## Fonctionnalités:
 - Créer un compte
