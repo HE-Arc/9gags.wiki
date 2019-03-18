@@ -1,14 +1,14 @@
-# 9gagS
+# 9gags
 
 ## Définition
-9gagS est une application web qui reprends le fonctionnement du site [[https://9gag.com]]. Un site de partage d'image avec un ranking et des commentaires. Le plus de notre application est la possibilité de ne pas afficher les images déjà vu.
+9gags est une application web qui reprends le fonctionnement du site [[https://9gag.com]]. Un site de partage d'image avec un ranking et des commentaires. Le plus de notre application est la possibilité de ne pas afficher les images déjà vu.
 
-## technologies:
+## Technologies:
 - Backend: Asp.net Core(C#)
 - Frontend: Vuejs (Javascript)
 - Base de données: Mysql
 
-## fonctionnalités:
+## Fonctionnalités:
 - Créer un compte
 - Se connecter
 - Mot de passe oublié
